@@ -1,0 +1,10 @@
+{
+    "files.associations": {
+        "stdint.h": "c",
+        "gpio.h": "c",
+        "string.h": "c",
+        "malloc.h": "c",
+        "math.h": "c",
+        "mathtool.h": "c"
+    }
+}
